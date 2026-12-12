@@ -2,9 +2,11 @@
 
   <PropertyGroup>
     <TargetFramework>net480</TargetFramework>
+    <DefineConstants>$(DefineConstants);RIMWORLD_1_5</DefineConstants>
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Include="..\..\..\Shared\Source\**\*.cs" Link="%(RecursiveDir)%(Filename)%(Extension)" />
     <PackageReference Include="Krafs.Rimworld.Ref" Version="1.5.4104" />
     <PackageReference Include="Lib.Harmony" Version="2.3.3" />
   </ItemGroup>

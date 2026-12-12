@@ -12,10 +12,18 @@ namespace CaravanMechRepairs.Patches
         {
             var type = AccessTools.TypeByName("RimWorld.Planet.Caravan");
 
+#if RIMWORLD_1_5
             return AccessTools.Method(type, "Tick");
+#else
+            return AccessTools.Method(type, "TickInterval");
+#endif
         }
 
+#if RIMWORLD_1_5
         public static void Postfix(ref Caravan __instance)
+#else
+        public static void Postfix(ref Caravan __instance, int delta)
+#endif
         {
             if (ModsConfig.BiotechActive)
                 CaravanRepairUtility.CheckRepair(__instance);
