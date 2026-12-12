@@ -11,4 +11,4 @@
 Repair mechs while on the road.
 
 ## Prerequisites
-Requires Visual Studio with .NET Framework 4.8.0 SDK and .NET 10 SDK to compile the assemblies.
+Requires MSBuild with .NET Framework 4.8.0 SDK (for versions 1.5 and 1.6) or .NET 10 SDK (for version 1.7) to compile the assemblies.
