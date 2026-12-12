@@ -50,10 +50,10 @@ namespace CaravanMechRepairs
             if (mechanitor != null)
             {
                 mechanoid.needs.energy.CurLevel -= mechanoid.GetStatValue(StatDefOf.MechEnergyLossPerHP);
-#if RIMWORLD_1_5
-                MechRepairUtility.RepairTick(mechanoid);
-#else
+#if RIMWORLD_1_6
                 MechRepairUtility.RepairTick(mechanoid, 1);
+#else
+                MechRepairUtility.RepairTick(mechanoid);
 #endif
                 MechsNeedingRepair.Clear();
             }

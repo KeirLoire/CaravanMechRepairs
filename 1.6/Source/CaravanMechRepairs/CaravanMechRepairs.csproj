@@ -2,6 +2,7 @@
 
   <PropertyGroup>
     <TargetFramework>net480</TargetFramework>
+    <DefineConstants>$(DefineConstants);RIMWORLD_1_6</DefineConstants>
   </PropertyGroup>
 
   <ItemGroup>
